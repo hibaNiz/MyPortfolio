@@ -450,6 +450,54 @@ if (experienceDots) experienceDots.id = 'exp-dots';
 setupSwipe('experience-swipe', 'exp-dots');
 setupSwipe('edu-cert-swipe', 'edu-dots');
 
+// --- Education & Certifications Tab Switching ---
+const eduCertTabs = document.querySelectorAll('.edu-cert-headers .subsection-title');
+const eduCertContainer = document.getElementById('edu-cert-swipe');
+
+if (eduCertTabs.length > 0 && eduCertContainer) {
+    // Set initial active tab
+    eduCertTabs[0].classList.add('active-tab');
+    
+    eduCertTabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+            const slideIndex = parseInt(tab.getAttribute('data-slide'));
+            const scrollDistance = slideIndex * eduCertContainer.clientWidth;
+            
+            // Update active tab
+            eduCertTabs.forEach(t => t.classList.remove('active-tab'));
+            tab.classList.add('active-tab');
+            
+            // Scroll to slide
+            eduCertContainer.scrollTo({
+                left: scrollDistance,
+                behavior: 'smooth'
+            });
+            
+            // Update dots
+            const dots = document.querySelectorAll('#edu-dots .dot');
+            dots.forEach((dot, idx) => {
+                dot.classList.toggle('active', idx === slideIndex);
+            });
+        });
+    });
+    
+    // Update tabs when scrolling
+    eduCertContainer.addEventListener('scroll', () => {
+        const scrollPos = eduCertContainer.scrollLeft;
+        const slideWidth = eduCertContainer.clientWidth;
+        const slideIndex = Math.round(scrollPos / slideWidth);
+        
+        eduCertTabs.forEach((tab, idx) => {
+            tab.classList.toggle('active-tab', idx === slideIndex);
+        });
+        
+        const dots = document.querySelectorAll('#edu-dots .dot');
+        dots.forEach((dot, idx) => {
+            dot.classList.toggle('active', idx === slideIndex);
+        });
+    });
+}
+
 // --- Custom Cursor & Water Ripple ---
 const cursor = document.getElementById('custom-cursor');
 const rippleContainer = document.getElementById('ripple-container');
