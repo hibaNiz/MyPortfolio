@@ -305,7 +305,9 @@ section {
 }
 .achievement-card:hover {
   border-color: var(--cyan);
+  background: rgba(22, 133, 140, 0.05);
   transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(22, 133, 140, 0.1);
 }
 .achievement-title {
   font-size: 1rem;
@@ -962,6 +964,13 @@ section {
   border-radius: 12px;
   border: 1px solid var(--card-border);
   margin-top: 0.5rem;
+  transition: all 0.3s;
+}
+.edu-card:hover {
+  border-color: var(--cyan);
+  background: rgba(22, 133, 140, 0.05);
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(22, 133, 140, 0.1);
 }
 .edu-header {
   display: flex;
@@ -996,6 +1005,13 @@ section {
   border-radius: 16px;
   border: 1px solid var(--card-border);
   text-align: left;
+  transition: all 0.3s;
+}
+.exp-item:hover {
+  border-color: var(--pink);
+  background: rgba(252, 104, 180, 0.05);
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(252, 104, 180, 0.1);
 }
 .exp-header {
   display: flex;
