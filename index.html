@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hiba Nizar | Portfolio</title>
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body style="cursor: none;">
+    <div id="custom-cursor"></div>
+    <div id="ripple-container"></div>
+    <div id="bubble-container"></div>
+    <nav class="navbar">
+        <div class="logo">
+            <span class="gradient-text">HIBA</span>
+        </div>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#experience">Experience</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Home -->
+        <section id="home">
+            <div class="hero-content">
+                <div class="badge">&lt;developer&gt;</div>
+                <h1 class="hero-name gradient-text">HIBA NIZAR</h1>
+                <h2 class="hero-role">Software Developer</h2>
+                <p class="hero-desc">Software developer with expertise in scalable backend systems, cloud-native apps,
+                    and mobile solutions.</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View Projects <i class="fa-solid fa-arrow-right"
+                            style="margin-left: 0.5rem;"></i></a>
+                    <a href="#contact" class="btn btn-outline">Get In Touch</a>
+                </div>
+                <div class="social-icons">
+                    <a href="https://github.com/hibaNiz" target="_blank" class="social-btn"><i
+                            class="fa-brands fa-github"></i></a>
+                    <a href="https://linkedin.com/in/hiba-nizar-22907b31b" target="_blank" class="social-btn"><i
+                            class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="mailto:hibanizar51@gmail.com" class="social-btn"><i class="fa-regular fa-envelope"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section id="about">
+            <div class="badge">&lt;about /&gt;</div>
+            <h2 class="section-title gradient-text">About Me</h2>
+            <div class="about-flex-container">
+                <div class="about-text">
+                    <p>Software developer with expertise in scalable backend systems, cloud-native apps, and mobile
+                        solutions. Proficient in Flutter, Python, AI, and DevOps (Docker, CI/CD, Kubernetes). Skilled in
+                        delivering high-performance, production-ready software with strong collaboration and
+                        problem-solving experience.</p>
+                    <p>Currently pursuing B.Tech in Computer Science at Amal Jyothi College of Engineering, I'm
+                        passionate about building innovative solutions that make a real impact. As a freelance
+                        developer, I've delivered high-performance applications for multiple clients while leading
+                        various student organizations.</p>
+                    <div style="margin-top: 2rem;">
+                        <a href="/resume.pdf" class="btn btn-outline"
+                            download="Hiba_Nizar_Software_Developer_Resume.pdf">
+                            <i class="fa-solid fa-download"></i> Download Resume
+                        </a>
+                    </div>
+                </div>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <div class="info-label">Based in</div>
+                        <div class="info-value">Kottayam, Kerala, India</div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-label">Open to</div>
+                        <div class="info-value">Full-time & Remote work</div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-label">Primary Stack</div>
+                        <div class="info-value">Flutter, Python, AI/ML</div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-label">Current Role</div>
+                        <div class="info-value">Freelance Developer</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Tree -->
+        <section id="skills">
+            <div class="badge">&lt;skills /&gt;</div>
+            <h2 class="section-title gradient-text">Tech Stack</h2>
+            <p class="skills-subtitle">Interactive skill tree - drag to rotate and explore sides</p>
+            <div id="tree-container">
+                <!-- Interactive HTML labels overlay will be generated by JS -->
+                <div id="tree-overlay"></div>
+            </div>
+
+            <!-- Education & Certifications Swipable -->
+            <div class="swipe-container" id="edu-cert-swipe">
+                <!-- Slide 1: Education -->
+                <div class="swipe-slide">
+                    <div class="education-section">
+                        <h3 class="subsection-title" style="text-align: left;"><i
+                                class="fa-solid fa-graduation-cap text-cyan"></i> Education</h3>
+                        <div class="edu-card">
+                            <div class="edu-header">
+                                <h4>B.Tech, Computer Science & Engineering</h4>
+                                <span class="edu-date">2023 – 2027</span>
+                            </div>
+                            <p class="edu-inst">Amal Jyothi College of Engineering, Kottayam</p>
+                        </div>
+                        <div class="edu-card">
+                            <div class="edu-header">
+                                <h4>Higher Secondary</h4>
+                                <span class="edu-date">2021 – 2023</span>
+                            </div>
+                            <p class="edu-inst">St. Mary’s GHSS, Kanjirappally</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 2: Certifications -->
+                <div class="swipe-slide">
+                    <div class="certifications-section">
+                        <h3 class="subsection-title" style="text-align: left;"><i
+                                class="fa-solid fa-award text-pink"></i> Certifications</h3>
+                        <div class="cert-grid">
+                            <div class="cert-card">
+                                <h4>Database Management System</h4>
+                                <p>NPTEL • Oct 2025</p>
+                            </div>
+                            <div class="cert-card">
+                                <h4>Foundation of Cloud IoT Edge ML</h4>
+                                <p>NPTEL • May 2025</p>
+                            </div>
+                            <div class="cert-card">
+                                <h4>Cloud Computing (IIT Kharagpur)</h4>
+                                <p>NPTEL • Nov 2024</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="swipe-dots" id="edu-dots">
+                <span class="dot active"></span>
+                <span class="dot"></span>
+            </div>
+        </section>
+
+        <!-- Experience & Achievements Swipe -->
+        <section id="experience">
+            <div class="badge">&lt;experience /&gt;</div>
+            <h2 class="section-title gradient-text">Experience & Highlights</h2>
+
+            <div class="swipe-container" id="experience-swipe">
+                <!-- Slide 1: Working Experience -->
+                <div class="swipe-slide">
+                    <h3 class="subsection-title"><i class="fa-solid fa-briefcase text-cyan"></i> Working Experience</h3>
+                    <div class="experience-list">
+                        <div class="exp-item">
+                            <div class="exp-header">
+                                <h4>Freelance | Flutter & Python Developer</h4>
+                                <span class="exp-date">2026 – Present</span>
+                            </div>
+                            <ul class="exp-details">
+                                <li>Built 15+ client solutions using Flutter + Python APIs</li>
+                                <li>Deployed and managed apps with Docker & cloud (DevOps workflows)</li>
+                                <li>Improved performance and reduced deployment time by 20%</li>
+                            </ul>
+                        </div>
+                        <div class="exp-item">
+                            <div class="exp-header">
+                                <h4>Voleergo Solutions LLP | Database Intern</h4>
+                                <span class="exp-date">June – July 2025</span>
+                            </div>
+                            <ul class="exp-details">
+                                <li>Worked as an intern in analytics and SQL domain</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 2: Achievements & Leadership -->
+                <div class="swipe-slide">
+                    <h3 class="subsection-title"><i class="fa-solid fa-trophy text-pink"></i> Achievements & Leadership
+                    </h3>
+                    <div class="achievements-grid">
+                        <div class="achievement-card">
+                            <div class="achievement-title"><i class="fa-solid fa-star text-pink"></i> GIS Hackathon 2026
+                            </div>
+                            <div class="achievement-desc">1st Place at RSET, powered by Nest Digital</div>
+                        </div>
+                        <div class="achievement-card">
+                            <div class="achievement-title"><i class="fa-solid fa-star text-cyan"></i> Hackfit 4.0</div>
+                            <div class="achievement-desc">2nd Place at FISAT</div>
+                        </div>
+                        <div class="achievement-card">
+                            <div class="achievement-title"><i class="fa-solid fa-crown text-pink"></i> Chairperson, IEEE
+                                SB AJCE</div>
+                            <div class="achievement-desc">Leading the IEEE Student Branch</div>
+                        </div>
+                        <div class="achievement-card">
+                            <div class="achievement-title"><i class="fa-solid fa-medal text-cyan"></i> General
+                                Secretary, Students' Council</div>
+                            <div class="achievement-desc">Student leadership role (2025-Present)</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="swipe-dots">
+                <span class="dot active"></span>
+                <span class="dot"></span>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects">
+            <div class="badge">&lt;projects /&gt;</div>
+            <h2 class="section-title gradient-text">Featured Work</h2>
+            <div class="projects-track-container">
+                <div class="projects-track">
+                    <div class="project-card">
+                        <img src="./swapreads.png" alt="SwapReads" class="project-img">
+                        <div class="project-content">
+                            <div style="display: flex; justify-content: space-between; align-items: start;">
+                                <h3>SwapReads</h3>
+                                <a href="https://github.com/hibaNiz" target="_blank" class="github-project-link"
+                                    title="View Source"><i class="fa-brands fa-github"></i></a>
+                            </div>
+                            <p>Web – Built a book exchange platform</p>
+                            <div class="project-tech"><span>HTML</span><span>CSS</span></div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <img src="./cosmopedia.png" alt="Cosmopedia" class="project-img">
+                        <div class="project-content">
+                            <div style="display: flex; justify-content: space-between; align-items: start;">
+                                <h3>Cosmopedia</h3>
+                                <a href="https://github.com/hibaNiz" target="_blank" class="github-project-link"
+                                    title="View Source"><i class="fa-brands fa-github"></i></a>
+                            </div>
+                            <p>Web – 3D interactive astronomical database</p>
+                            <div class="project-tech"><span>HTML</span><span>Web Tech</span></div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <img src="./nyayamithra.png" alt="NyayaMithra" class="project-img">
+                        <div class="project-content">
+                            <div style="display: flex; justify-content: space-between; align-items: start;">
+                                <h3>NyayaMithra</h3>
+                                <a href="https://github.com/hibaNiz" target="_blank" class="github-project-link"
+                                    title="View Source"><i class="fa-brands fa-github"></i></a>
+                            </div>
+                            <p>AI – Legal and civic assistance platform</p>
+                            <div class="project-tech"><span>Dart</span><span>AI Concepts</span></div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <img src="./librolog.png" alt="LibroLog" class="project-img">
+                        <div class="project-content">
+                            <div style="display: flex; justify-content: space-between; align-items: start;">
+                                <h3>LibroLog</h3>
+                                <a href="https://github.com/hibaNiz" target="_blank" class="github-project-link"
+                                    title="View Source"><i class="fa-brands fa-github"></i></a>
+                            </div>
+                            <p>Web – Reading tracker with analytics</p>
+                            <div class="project-tech"><span>Flask</span><span>CSS</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact">
+            <div class="contact-bg"></div>
+            <div class="badge" style="z-index: 1;">&lt;contact /&gt;</div>
+            <h2 class="section-title gradient-text" style="z-index: 1;">Let's Work Together</h2>
+            <p class="skills-subtitle" style="z-index: 1;">Got a project in mind? Drop me a message and let's create
+                something amazing!</p>
+            <button id="open-message-modal" class="leave-message-btn" style="margin-top:2rem;">
+                <i class="fa-regular fa-comment-dots"></i> Leave a Message
+            </button>
+
+            <div class="contact-content">
+                <h3 class="subsection-title">Get In Touch</h3>
+                <p class="contact-desc">I'm always open to discussing new projects, creative ideas, or opportunities to
+                    be part of your vision.</p>
+                <div class="contact-box">
+                    <div class="contact-item">
+                        <div class="icon-wrapper"><i class="fa-regular fa-envelope"></i></div>
+                        <div>
+                            <h4>Email</h4>
+                            <a href="mailto:hibanizar51@gmail.com">hibanizar51@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="icon-wrapper purple"><i class="fa-solid fa-location-dot"></i></div>
+                        <div>
+                            <h4>Location</h4>
+                            <span style="color: white; font-weight: 600; font-size: 1.1rem;">Kottayam, Kerala,
+                                India</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="connect-with-me" style="margin-top: 3rem; text-align: center; position: relative; z-index: 1;">
+                <h4>Connect with me</h4>
+                <div class="social-icons" style="justify-content: center;">
+                    <a href="https://github.com/hibaNiz" target="_blank" class="social-btn"><i
+                            class="fa-brands fa-github"></i></a>
+                    <a href="https://linkedin.com/in/hiba-nizar-22907b31b" target="_blank" class="social-btn"><i
+                            class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Message Modal -->
+        <div id="message-modal" class="modal-overlay">
+            <div class="modal-content">
+                <button id="close-modal" class="close-btn"><i class="fa-solid fa-xmark"></i></button>
+                <h2 style="margin-bottom: 1.5rem; text-align: left;">Send Message</h2>
+                <form class="contact-form" id="contact-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Your Name</label>
+                            <input type="text" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Your Email</label>
+                            <input type="email" placeholder="john@example.com" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Subject</label>
+                        <input type="text" placeholder="Project Inquiry" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Message</label>
+                        <textarea placeholder="Tell me about your project..." rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit"><i class="fa-regular fa-paper-plane"></i> Send
+                        Message</button>
+                </form>
+            </div>
+        </div>
+    </main>
+    <script type="module" src="./main.js"></script>
+</body>
+
+</html>
