@@ -693,10 +693,32 @@ function deliverMail(onDone) {
     requestAnimationFrame(frame);
 }
 
-document.querySelector('#contact-form').addEventListener('submit', event => {
+document.querySelector('#contact-form').addEventListener('submit', async event => {
     event.preventDefault();
-    // Dummy send for now: nothing is delivered yet, the cat just runs off with the letter.
-    event.currentTarget.reset();
-    dialog.close();
-    deliverMail(() => {});
+    const form = event.currentTarget;
+    const submit = form.querySelector('[type="submit"]');
+    const status = form.querySelector('#form-status');
+    if (submit.disabled) return;
+    submit.disabled = true;
+    status.textContent = 'Sending…';
+    status.classList.remove('is-error');
+    try {
+        const response = await fetch('/api/contact', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(Object.fromEntries(new FormData(form))),
+        });
+        const result = await response.json().catch(() => ({}));
+        if (!response.ok) throw new Error(result.error || 'The message could not be sent. Please try again.');
+        // Sent: the cat runs off with the letter.
+        form.reset();
+        status.textContent = '';
+        dialog.close();
+        deliverMail(() => {});
+    } catch (error) {
+        status.textContent = error instanceof TypeError ? 'You seem to be offline. Please try again.' : error.message;
+        status.classList.add('is-error');
+    } finally {
+        submit.disabled = false;
+    }
 });
